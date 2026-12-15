@@ -154,3 +154,125 @@ a:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-o
   .sec-head{margin-bottom:36px}
 }
 @media (prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+
+/* ===== Undersidor ===== */
+.crumbs{display:flex;flex-wrap:wrap;gap:6px 10px;font-family:var(--petit);font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-variant-numeric:lining-nums;color:var(--gra)}
+.crumbs a{color:var(--gra)}
+.crumbs span[aria-hidden]{opacity:.6}
+.page-head{padding-block:clamp(48px,7vw,88px) clamp(36px,5vw,56px)}
+.page-head h1{font-family:var(--grand);font-weight:400;font-size:clamp(40px,6vw,68px);line-height:1.08;text-wrap:balance;margin-top:22px;max-width:18ch}
+.page-head .ingress{font-family:var(--std);font-size:clamp(20px,2.2vw,26px);line-height:1.4;max-width:760px;margin-top:24px;text-wrap:pretty}
+.page-head.neg{padding-inline:0}
+.page-head.neg .crumbs,.page-head.neg .crumbs a{color:var(--gra-neg)}
+
+.layout{display:flex;flex-wrap:wrap;gap:48px 80px;padding-bottom:var(--sec);border-top:1px solid var(--rule-soft);padding-top:56px}
+.layout>.content{flex:999 1 560px;min-width:0}
+.layout>.side{flex:1 1 240px;max-width:320px}
+.side h2{font-family:var(--petit);font-weight:400;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--lila);margin-bottom:14px}
+.side li a{display:block;padding:10px 0;border-top:1px solid var(--rule-soft);font-family:var(--std);font-size:17px;line-height:1.35}
+.side li:last-child a{border-bottom:1px solid var(--rule-soft)}
+.side a[aria-current="page"]{font-style:italic;color:var(--lila)}
+
+.prose{max-width:720px}
+.prose>*+*{margin-top:1.1em}
+.prose p{font-size:19px;line-height:1.6}
+.prose p+p{margin-top:0;text-indent:1.5em}
+.prose h2{font-family:var(--std);font-weight:400;font-size:clamp(24px,2.4vw,30px);line-height:1.25;margin-top:1.8em;text-wrap:balance}
+.prose h3{font-family:var(--grand);font-weight:400;font-size:15px;line-height:1.4;letter-spacing:.18em;text-transform:uppercase;font-variant-numeric:lining-nums;margin-top:2em}
+.prose h3::after{content:"";display:block;width:var(--harlinje-langd);height:1px;background:currentColor;margin-top:12px}
+.prose h2+p,.prose h3+p,.prose figure+p,.prose ul+p,.prose ol+p,.prose blockquote+p,.prose .table+p{text-indent:0;margin-top:1em}
+.prose ul,.prose ol{font-size:19px;line-height:1.55;padding-left:1.2em}
+.prose ul{list-style:none;padding-left:0}
+.prose ul li{padding-left:1.2em;position:relative}
+.prose ul li::before{content:"·";position:absolute;left:.3em;color:var(--lila)}
+.prose ol{list-style:decimal}
+.prose li+li{margin-top:.35em}
+.prose blockquote{margin:1.6em 0;padding-left:24px;border-left:1px solid var(--rule-soft);font-family:var(--std);font-style:italic;font-size:21px;line-height:1.5}
+.prose a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.22em}
+.prose figure{margin-block:2em}
+.prose figure img{width:100%;height:auto;display:block}
+figcaption{font-family:var(--petit);font-size:14px;line-height:1.5;color:var(--gra);margin-top:10px}
+.table{overflow-x:auto}
+.table table{border-collapse:collapse;width:100%;font-size:16px;line-height:1.45}
+.table th,.table td{text-align:left;vertical-align:top;padding:10px 16px 10px 0;border-bottom:1px solid var(--rule-soft)}
+.table th{font-family:var(--petit);font-weight:400;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--lila)}
+
+/* Avsnittssida: kort */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:56px 48px;padding-bottom:var(--sec);border-top:1px solid var(--rule-soft);padding-top:56px}
+.card{display:flex;flex-direction:column;gap:12px}
+.card:hover{text-decoration:none}
+.card:hover h2{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em}
+.card img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:block;margin-bottom:10px;background:#f1f0f2}
+.card h2{font-family:var(--std);font-weight:400;font-size:28px;line-height:1.2;text-wrap:balance}
+.card p{font-size:17px;line-height:1.55}
+.card .caps{margin-top:auto;padding-top:8px;font-size:12px}
+
+/* Register: årtal eller ämbete till vänster om axeln */
+.register li{display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr);gap:4px 40px;padding:18px 0;border-top:1px solid var(--rule-soft)}
+.register li:last-child{border-bottom:1px solid var(--rule-soft)}
+.register .ax{font-family:var(--std);font-style:italic;color:var(--lila);font-size:18px;line-height:1.4;font-variant-numeric:oldstyle-nums}
+.register .nm{font-size:19px;line-height:1.45}
+.register .nm small{display:block;font-size:15px;color:var(--gra)}
+
+/* Bildgalleri */
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:16px}
+.gallery a{display:block}
+.gallery{align-items:start}
+.gallery img{width:100%;height:auto;display:block}
+.gallery figcaption{margin-top:8px}
+
+/* Nyheter och kalender på undersidor */
+.newslist article{display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr);gap:8px 40px;padding:32px 0;border-top:1px solid var(--rule-soft)}
+.newslist article:last-child{border-bottom:1px solid var(--rule-soft)}
+.newslist h2{font-family:var(--std);font-weight:400;font-size:28px;line-height:1.2;margin-bottom:12px;text-wrap:balance}
+.newslist img{width:100%;max-width:520px;height:auto;margin-top:18px;display:block}
+.newslist .prose p{font-size:18px}
+
+@media (max-width:760px){
+  .layout>.side{max-width:none;order:2}
+  .register li,.newslist article{grid-template-columns:1fr}
+}
+
+/* Bilder och knappar på undersidor */
+.lead-img{margin-bottom:56px}
+.lead-img img{width:100%;height:auto;display:block}
+.prose .knapp{margin-top:1.6em}
+.prose .knapp a{text-decoration:none}
+.layout--intro{border-top:1px solid var(--rule-soft);padding-bottom:0}
+.newslist .when{padding-top:6px}
+.prose .gallery{margin-block:1.6em}
+.prose .gallery figure{margin:0}
+.prose .gallery figcaption{font-size:13px}
+
+/* Bilder på startsidan */
+.news img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;display:block;margin-bottom:20px;background:#f1f0f2}
+.explore img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:block;margin-bottom:14px;background:#f1f0f2}
+
+/* Små bilder (märken, vapen) och porträtt blåses inte upp */
+.prose figure.liten img{width:auto;max-width:min(100%,280px)}
+.prose figure.portratt img{width:auto;max-width:min(100%,400px)}
+.prose figure.liten figcaption,.prose figure.portratt figcaption{max-width:400px}
+.card img[src$=".png"],.news img[src$=".png"],.explore img[src$=".png"]{object-fit:contain;background:none;padding:12px}
+
+/* Nyheter: bild i egen spalt */
+.newslist article{grid-template-columns:minmax(0,200px) minmax(0,1fr) minmax(0,240px)}
+.newslist .news-img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:block;margin:6px 0 0;background:#f1f0f2}
+.newslist .news-img[src$=".png"]{object-fit:contain;background:none}
+@media (max-width:960px){
+  .newslist article{grid-template-columns:minmax(0,180px) minmax(0,1fr)}
+  .newslist .news-img{grid-column:2;max-width:360px}
+}
+@media (max-width:760px){
+  .newslist article{grid-template-columns:1fr}
+  .newslist .news-img{grid-column:auto}
+}
+/* Gallerier i textspalten: mindre rutor. Breda sidor (bildgalleri) får hela bredden */
+.prose .gallery{grid-template-columns:repeat(auto-fill,minmax(min(100%,150px),1fr))}
+.prose.bred{max-width:none}
+.prose.bred>p,.prose.bred>h2,.prose.bred>h3,.prose.bred>ul{max-width:720px}
+.prose.bred .gallery{grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr))}
+.card img,.explore img,.news img{object-position:50% 25%}
+.prose ol.register{list-style:none;padding-left:0}
+.page-head h1{font-size:clamp(34px,6vw,68px);overflow-wrap:break-word}
+.prose.bred .gallery{grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:40px 24px;margin-bottom:2.4em}
+.prose.bred .gallery figcaption{font-size:14px;line-height:1.5}
